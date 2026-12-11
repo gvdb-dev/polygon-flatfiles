@@ -104,6 +104,10 @@ pytest
 
 The tests use small generated files and a fake S3 client, so they need no credentials or network.
 
+## Related
+
+[gexkit](https://github.com/gvdb-dev/gexkit) computes gamma exposure, gamma walls, the gamma flip and options flow side from data like this.
+
 ## License
 
 Apache 2.0. If you redistribute this or build on it, keep the [NOTICE](NOTICE) file with it.
