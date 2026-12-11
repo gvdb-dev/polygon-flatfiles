@@ -7,7 +7,7 @@ Turn [Polygon.io](https://polygon.io) (now Massive) flat files into clean, crash
 - **Downloads and writes are safe**: a crash or Ctrl-C never leaves half a file that looks complete.
 
 ```bash
-pip install "polygon-flatfiles[s3]"
+pip install "polygon-flatfiles[s3] @ git+https://github.com/gvdb-dev/polygon-flatfiles"
 export POLYGON_S3_ACCESS_KEY=... POLYGON_S3_SECRET_KEY=...
 
 polygon-flatfiles stock-trades   --date 2026-12-10 --out ./data
