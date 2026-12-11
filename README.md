@@ -90,6 +90,7 @@ Other pieces you can use on their own:
 
 ## Good to know
 
+- Works with DuckDB 1.3 and 2.x; both are tested. DuckDB 2.0 dropped the old `x -> ...` lambda syntax, which breaks many older conversion scripts; this package uses the new `lambda x: ...` form.
 - You need a Polygon/Massive plan that includes flat files. This project is not affiliated with Polygon.io or Massive.
 - A full day of US stock quotes is very large. The CLI checks there's room for the download plus the output (and leaves `--reserve-gb` free) before it starts.
 - `polygon-flatfiles prune --out ./data --keep 60` keeps the newest 60 days of stock trades and quotes and clears leftovers from killed runs. The options tape is never pruned.
