@@ -9,4 +9,4 @@ Modules:
     calendar  NYSE trading days and early closes, standard library only
     atomic    crash-safe Parquet / JSON writes and manifests
 """
-__version__ = '0.1.0'
+__version__ = '0.1.1'
