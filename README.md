@@ -109,7 +109,11 @@ The tests use small generated files and a fake S3 client, so they need no creden
 
 ## Related
 
-[gexkit](https://github.com/gvdb-dev/gexkit) computes gamma exposure, gamma walls, the gamma flip and options flow side from data like this.
+- [gexkit](https://github.com/gvdb-dev/gexkit): gamma exposure, gamma walls, the gamma flip and options flow side, from data like this
+- [releaselag](https://github.com/gvdb-dev/releaselag): when US macro numbers were really public
+- [MarketBell](https://gvdb.dev/apps/marketbell/): a free Mac menu bar app that counts down to each market's open and close
+
+More open source from gvdb: [gvdb.dev/open-source](https://gvdb.dev/open-source/).
 
 ## License
 
