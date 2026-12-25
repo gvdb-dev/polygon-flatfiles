@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "polygon-flatfiles"
-version = "0.1.1"
+version = "0.1.2"
 description = "Polygon.io (Massive) flat files to clean, crash-safe Parquet: stock trades and quotes with DuckDB, the OPRA options tape with PyArrow."
 readme = "README.md"
 license = "Apache-2.0"
